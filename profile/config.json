@@ -1,0 +1,195 @@
+{
+  "username": "Aditya-ha11",
+  "shortName": "ADITYA",
+  "role": "CS Student building ML pipelines, cloud tools & open-source",
+  "location": "Bhubaneswar, India",
+  "photo": "profile/avatar.png",
+  "about": [
+    {
+      "message": "feat: contributing to open-source MCP & Python ML repos",
+      "date": "today"
+    },
+    {
+      "message": "docs: preparing for GATE 2027 (DA/CSE) & cloud systems",
+      "date": "this week"
+    },
+    {
+      "message": "ship: built FlowPulse AI & fine-tuned Llama 3.2 QLoRA",
+      "date": "last month"
+    },
+    {
+      "message": "init: started CSE undergrad & Java competitive programming",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "PyTorch",
+      "icon": "pytorch"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "AWS",
+      "icon": "aws"
+    },
+    {
+      "name": "GCP",
+      "icon": "googlecloud"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "OpenCV",
+      "icon": "opencv"
+    },
+    {
+      "name": "HuggingFace",
+      "icon": "huggingface"
+    },
+    {
+      "name": "Plotly",
+      "icon": "plotly"
+    },
+    {
+      "name": "Kaggle",
+      "icon": "kaggle"
+    }
+  ],
+  "projects": [
+    {
+      "name": "flowpulse-ai",
+      "url": "https://github.com/MOHITPRADHAN35/flowpulse-ai",
+      "description": "Hospital discharge coordinator with parallel workflows and multilingual care instructions.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": [
+        "AI",
+        "Healthcare",
+        "Full-Stack"
+      ]
+    },
+    {
+      "name": "pyaptamer",
+      "url": "https://github.com/gc-os-ai/pyaptamer",
+      "description": "Open-source fix for skorch pickle loading compatibility with PyTorch 2.x.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": [
+        "PyTorch",
+        "ML",
+        "Open Source"
+      ]
+    },
+    {
+      "name": "slowfw",
+      "url": "https://github.com/Somilg11/slowfw",
+      "description": "Expanded MCP client setup guide for Claude Desktop, Cursor, and VS Code.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": [
+        "MCP",
+        "Docs",
+        "Open Source"
+      ]
+    },
+    {
+      "name": "visual-anomaly-ml",
+      "url": "https://github.com/Aditya-ha11",
+      "description": "Multi-scale ResNet18 + Mahalanobis anomaly detection pipeline on MVTec AD.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": [
+        "Vision",
+        "PyTorch",
+        "XGBoost"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@Aditya-ha11",
+      "url": "https://github.com/Aditya-ha11",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "Aditya Kumar Sahu",
+      "url": "https://linkedin.com/in/your-linkedin",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@your-instagram",
+      "url": "https://instagram.com/your-instagram",
+      "icon": "instagram"
+    },
+    {
+      "name": "Email",
+      "handle": "Get in touch",
+      "url": "mailto:your-email@example.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
